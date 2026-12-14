@@ -8,7 +8,7 @@ I am currently seeking a Summer 2027 Software Engineering Internship where I can
 | Project | What it is |
 |---|---|
 | [AI-Based Stress and Productivity Monitoring System (team project with Nidhi Thomas)](https://github.com/Nidhithomasp/AI-Based-Stress-Productivity-Monitoring-System) | Stress-aware productivity monitoring system built as a team project; repository hosted on my teammate's account |
-| [Zabfora Technologies Website](https://github.com/ArunimaSanjeev/zabfora-website) | Multi-page HTML/CSS/JS website with a single-file PHP admin portal for news and announcements |
+| [Zabfora Technologies Website](https://github.com/ArunimaSanjeev/zabfora-website-showcase) | Multi-page HTML/CSS/JS website for a software company: ten service pages, responsive layout and self-hosted fonts |
 | [Multimodal Sentiment Analysis](https://github.com/ArunimaSanjeev/Sentiment-Analysis-of-Product-Reviews) | CNN for review images and Bi-LSTM for review text |
 | [Potato Leaf Disease Detection](https://github.com/ArunimaSanjeev/Potato-Plant-Leaf-Disease-Detection) | Custom CNN in TensorFlow/Keras for 3-class potato leaf disease classification |
 | [CKD Risk Prediction Pipeline](https://github.com/ArunimaSanjeev/Adaptive-Risk-Index-CKD-Prediction-Pipeline) | Random Forest, PCA and KMeans pipeline that computes an adaptive risk index for Chronic Kidney Disease, with SHAP explanations |

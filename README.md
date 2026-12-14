@@ -13,6 +13,8 @@ I am currently seeking a Summer 2027 Software Engineering Internship where I can
 | [Risk and Uncertainty Modelling](https://github.com/ArunimaSanjeev/Risk-and-Uncertainty-Modelling-in-Government-Software-Projects) | Monte Carlo simulation and FMEA applied to risk in government software projects |
 | [IoT Heart Monitoring System](https://github.com/ArunimaSanjeev/IoT-Heart-Monitoring-System) | System design for a multi-layer IoT cardiac monitor (design document, no code) |
 | [Docker Static Website](https://github.com/ArunimaSanjeev/docker-static-website) | Static website deployed in a Docker container |
+| [Bilingual Query Classification (research paper)](https://github.com/ArunimaSanjeev/KCC-Bilingual-QueryType-Classification) | Tamil-English sentence-pair fusion for Kisan Call Centre query types; IndicBERT v2 reaches 95.57% accuracy |
+| [Zabfora Technologies Website](https://github.com/ArunimaSanjeev/zabfora-website) | Multi-page HTML/CSS/JS website with a single-file PHP admin portal for news and announcements |
 
 ### 🧰 Tech Stack
 

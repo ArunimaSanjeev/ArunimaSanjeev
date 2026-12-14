@@ -3,6 +3,17 @@ I am a fourth-year Software Engineering student at VIT Vellore with a keen inter
 
 I am currently seeking a Summer 2027 Software Engineering Internship where I can contribute to real-world projects, collaborate with experienced teams, and expand my expertise in large-scale engineering.
 
+### Projects
+
+| Project | What it is |
+|---|---|
+| [CKD Risk Prediction Pipeline](https://github.com/ArunimaSanjeev/Adaptive-Risk-Index-CKD-Prediction-Pipeline) | Random Forest, PCA and KMeans pipeline that computes an adaptive risk index for Chronic Kidney Disease, with SHAP explanations |
+| [Multimodal Sentiment Analysis](https://github.com/ArunimaSanjeev/Sentiment-Analysis-of-Product-Reviews) | CNN for review images and Bi-LSTM for review text |
+| [Potato Leaf Disease Detection](https://github.com/ArunimaSanjeev/Potato-Plant-Leaf-Disease-Detection) | Custom CNN in TensorFlow/Keras for 3-class potato leaf disease classification |
+| [Risk and Uncertainty Modelling](https://github.com/ArunimaSanjeev/Risk-and-Uncertainty-Modelling-in-Government-Software-Projects) | Monte Carlo simulation and FMEA applied to risk in government software projects |
+| [IoT Heart Monitoring System](https://github.com/ArunimaSanjeev/IoT-Heart-Monitoring-System) | System design for a multi-layer IoT cardiac monitor (design document, no code) |
+| [Docker Static Website](https://github.com/ArunimaSanjeev/docker-static-website) | Static website deployed in a Docker container |
+
 ### 🧰 Tech Stack
 
 **Languages**

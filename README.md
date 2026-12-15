@@ -1,7 +1,12 @@
-## Hi there 👋
-I am a fourth-year Software Engineering student at VIT Vellore with a keen interest in software development. My technical strengths include Python, Java, MySQL, and full-stack development using HTML, CSS, JavaScript, and React.
+## Arunima Sanjeev
 
-I am currently seeking a Summer 2027 Software Engineering Internship where I can contribute to real-world projects, collaborate with experienced teams, and expand my expertise in large-scale engineering.
+**Software Engineering | Applied AI/ML | Full-Stack Development**
+
+Fourth-year Software Engineering student at VIT Vellore, interested in building practical AI/ML solutions and scalable software applications. My project work spans machine learning, NLP, computer vision and full-stack development, and I enjoy applying AI techniques to real-world problems through research and software development.
+
+**Research:** co-author of a paper on bilingual Tamil-English query classification of Kisan Call Centre logs (IndicBERT v2, 95.57% accuracy).
+
+**Currently seeking:** Summer 2027 Software Engineering / Applied AI-ML internship.
 
 ### Projects
 
